@@ -22,7 +22,7 @@ body::after { width: 52vw; height: 52vw; right: -14vw; bottom: -18vw; background
 
 a { color: var(--ink); }
 a:focus-visible, .btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; border-radius: 12px; }
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 .skip { position: absolute; left: -999px; top: 8px; background: #fff; color: var(--dark); padding: 10px 16px;
   border-radius: 10px; z-index: 10; font-weight: 700; }
 .skip:focus { left: 12px; }
